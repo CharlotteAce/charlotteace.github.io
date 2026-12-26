@@ -1,3 +1,5 @@
+@import "notofit-jp/notofit-jp.css";
+
 :root{
   --charlotteace-deep: #000420; /*C100M50Y30K90*/
   --charlotteace-dark: #182f60;
@@ -58,10 +60,30 @@
   border-width: 0;
 }
 
-*{font-family:Noto Sans JP,sans-serif;margin:0;padding:0;outline:none;}
+* {
+    font-family: "Notofit JP", "Noto Sans JP", sans-serif;
+    margin: 0;
+    padding: 0;
+    outline: none;
+    text-align: justify;
+}
+#site_title {
+  font-family:Noto Sans JP,
+  sans-serif;
+  margin:0;
+  padding:0;
+  outline:none;
+}
 *:hover{transition: all 0.3s;}
 html{font-size: 10px; height: 100%;}
-body{color:var(--main-font-color);background-color:var(--main-bg-color); height: 100%; top: 0;}
+body{
+  color:var(--main-font-color);
+  background-color:var(--main-bg-color);
+  height: 100%;
+  top: 0;
+  text-autospace: normal;
+  font-kerning: normal;
+}
 header{padding: 1.6rem 0;color:white;background-color:var(--header-bg-color);}
 h1{padding:0.6rem 0; font-weight: 600; margin: 5.6rem 0 0; }
 h2{padding:0.6rem 0; font-weight: 600; margin: 4.8rem 0 0; }
