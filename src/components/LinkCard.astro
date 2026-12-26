@@ -134,7 +134,7 @@ if (!thumbnail_images["/src"+frontmatter.image.url]) throw new Error(`"${"/src"+
     width: min(24rem, calc(calc(100% - 3.2rem) / 3));
     height: 13.5rem;
     border: 1px solid var(--linkcard-border);
-    border-radius: 0.8rem;
+    border-radius: 4px;
     background-color: var(--linkcard-bg-color);
     overflow: hidden;
   }
@@ -178,6 +178,7 @@ if (!thumbnail_images["/src"+frontmatter.image.url]) throw new Error(`"${"/src"+
     -webkit-box-orient: vertical; /* 必須 */
     -webkit-line-clamp: 2; /* 行数を制限 */
     overflow: hidden; /* はみ出た部分を非表示 */
+    text-align: initial;
   }
   .linkcard .card_data p{
     margin: 0 -0.2rem 0;

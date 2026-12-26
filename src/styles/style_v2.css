@@ -7,27 +7,28 @@
   --charlotteace-blue: #136eab;
   --charlotteace-water: #2990d0;
   --charlotteace-sky: #5bb2e1;
-  --charlotteace-pale: #b0bfcd; /* C30M15Y10K10 */
+  --charlotteace-pale: #faffff; /* C2M0Y0K0 */
   --dark-gray: #353542;
   --middle-gray: #515155;
   --light-gray: #a4a8ab;
 
   /*ライトモード時*/
-  --main-font-color: black;
-  --main-bg-color: color-mix(in srgb, var(--charlotteace-pale) 60%, transparent);
+  --main-font-color: var(--charlotteace-deep);
+  --main-bg-color: var(--charlotteace-pale);
   --main-deep-color: black;
   --header-font-color: white;
-  --header-bg-color: var(--charlotteace-theme);
-  --header-border-color: var(--charlotteace-dark);
+  --header-bg-color: var(--charlotteace-dark);
+  --header-border-color: var(--charlotteace-theme);
   --header-font-focus: var(--charlotteace-dark);
   --header-bg-focus: var(--charlotteace-sky);
   --link-font-color: var(--charlotteace-blue);
   --link-visited-color: var(--dark-gray);
 
-  --linkcard-bg-color: color-mix(in srgb, var(--main-bg-color) 50%, transparent);
-  --linkcard-border: var(--charlotteace-sky);
-  --linkcard-border-active: var(--charlotteace-deep);    
-  --codeblock-bg-color: color-mix(in srgb, var(--charlotteace-theme) 10%, var(--dark-gray));
+  --linkcard-bg-color: color-mix(in srgb, var(--charlotteace-water) 10%, transparent);
+  --linkcard-border: var(--charlotteace-water);
+  --linkcard-border-active: var(--charlotteace-deep);		
+
+  --codeblock-bg-color: color-mix(in srgb, var(--charlotteace-theme) 50%, var(--dark-gray));
 }
 @media (prefers-color-scheme: dark) {
   :root{
@@ -37,12 +38,14 @@
     --header-font-color: white;
     --header-bg-color: var(--charlotteace-dark);
     --header-border-color: var(--charlotteace-theme);
+    --header-font-focus: var(--charlotteace-dark);
     --link-font-color: var(--charlotteace-sky);
     --link-visited-color: var(--light-gray);
 
     --linkcard-bg-color: color-mix(in srgb, var(--charlotteace-theme) 20%, transparent);
     --linkcard-border: var(--charlotteace-theme);
-    --linkcard-border-active: var(--link-theme-color);   
+    --linkcard-border-active: var(--link-theme-color);
+    
     --codeblock-bg-color: var(--linkcard-bg-color);
   }
 }
@@ -159,13 +162,13 @@ code {
   background-color: var(--codeblock-bg-color);
   margin: -0.8rem 0.4rem;
   padding: 0.8rem;
-  border-radius: 0.8rem;
+  border-radius: 4px;
   color: white;
 }
 pre.astro-code {
   background-color: var(--codeblock-bg-color) !important;
   overflow: visible !important;
-  border-radius: 0.8rem;
+  border-radius: 4px;
   padding: 1.6rem;
 }
 pre.astro-code code {
@@ -254,7 +257,7 @@ pre.astro-code code {
   padding: 0.4rem;
   float: left;
   color: var(--header-font-color);
-  border-radius: 0.4rem;
+  border-radius: 4px;
   border: 1px solid var(--header-border-color);
   text-decoration: none;
   background-color: var(--header-bg-color);
@@ -303,7 +306,7 @@ blockquote{
   background-color: color-mix(in srgb, var(--blockquote-bg-color) 80%, transparent);
   margin-top: 4rem;
   padding: 1.6rem;
-  border-radius: 0.8rem;
+  border-radius: 4px;
 }
 blockquote p{
   margin: 0;
