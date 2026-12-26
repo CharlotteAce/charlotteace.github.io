@@ -14,7 +14,7 @@
   url: https://sueakiyama.github.io
   thumbnail: /images/link_exchange/tsue.png
   logo: /images/link_exchange/lsue.png
-  banner: /images/link_exchange/bsue.png
+  banner: https://sueakiyama.github.io/images/banner.webp
 
   themeColor: "#E74727"
   subColor: white
