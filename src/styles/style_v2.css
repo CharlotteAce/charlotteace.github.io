@@ -30,7 +30,7 @@
 
   --codeblock-bg-color: color-mix(in srgb, var(--charlotteace-theme) 50%, var(--dark-gray));
 }
-@media (prefers-color-scheme: dark) {
+@media (prefers-color-scheme: dark),(prefers-color-scheme: light) {
   :root{
     --main-font-color: white;
     --main-bg-color: var(--charlotteace-deep);
@@ -297,7 +297,7 @@ pre.astro-code code {
 blockquote{
   --blockquote-bg-color: var(--light-gray);
 }
-@media (prefers-color-scheme: dark) {
+@media (prefers-color-scheme: dark),(prefers-color-scheme: light) {
   blockquote{
     --blockquote-bg-color: var(--dark-gray);
   }
