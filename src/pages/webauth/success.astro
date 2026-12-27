@@ -1,0 +1,19 @@
+---
+import AddHeaderFooter from '@src/layouts/AddHeaderFooter.astro';
+import A from '@src/components/A.astro';
+
+const { pageTitle } = Astro.props;
+const canonical = "/";
+const noindex = true;
+---
+<AddHeaderFooter pageTitle={ pageTitle } canonical={ canonical } noindex={ noindex }>
+  <meta http-equiv="refresh" content="3; url=/">
+  <div id="wrapper">
+    <div id="title">
+      <h1>Success</h1>
+    </div>
+    <div id="main">
+      <blockquote>インターネットをご利用いただけます。3秒後に<A href="/">トップページ</A>へ移動します。</blockquote>
+    </div>
+  </div>
+</AddHeaderFooter>
