@@ -1,4 +1,4 @@
-updated: "2026-11-24"
+updated: "2027-01-02"
 
 memo:
   status:
@@ -26,18 +26,29 @@ memo:
 
 
 events:
+  - title: "Umamusume Racing Carnival 04"
+    circle: "ど"
+    status: "tentative"
+    sortDate: "2027-04-11"
+    body: |
+      - 2027年04月11日(日)　12:00～15:30
+      - [東京流通センター](https://www.trc-inc.co.jp/access/) 第NN展示場aaホール
+        - 東京モノレール「流通センター駅」徒歩1分
+
   - title: "コミックマーケット109"
     circle: "天・ど"
-    status: "upcoming"
+    status: "past"
+    sortDate: "2026-12-31"
+    body: |
+      - 2026年12月31日(水)
+
+  - title: "コミックマーケット109"
+    circle: "天"
+    status: "cancelled"
     sortDate: "2026-12-29"
     body: |
-      - 2026年12月29日(火)・31日(水)　10:30～16:00
-        - 【天】12/29(火) 南地区 南2ホール d27a
-        - 【ど】12/31(木) 南地区 南2ホール e17a
-        - しのはらは2日目(12/30(水))に出展いたしません。ご注意ください。
-      - [東京ビッグサイト](https://www.bigsight.jp/visitor/access/)
-        - ゆりかもめ「東京ビッグサイト駅」徒歩3分
-        - りんかい線「国際展示場駅」徒歩7分
+      - ~~2026年12月29日(火)~~
+      - 都合によりしのはら恵は欠席での出展となりました。
 
   - title: "コミックアカデミー29"
     circle: "天"
